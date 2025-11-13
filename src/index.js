@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url'
 import path from 'path'
 import { Server } from 'socket.io'
 import SocketIo from './socket.js'
+import cors from 'cors'
 
 // ESM
 const __filename = fileURLToPath(import.meta.url);
@@ -19,6 +20,7 @@ SocketIo(io)
 const port = 3000
 app.set('port', port)
 app.use(express.static(path.join(__dirname, 'public')))
+app.use(cors())
 
 
 

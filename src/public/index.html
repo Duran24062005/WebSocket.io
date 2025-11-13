@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <h1>Hi There! i'm Alexi 👋</h1>
+    <h2>Welcome to my Drawing App</h2>
+    <div class="content">
+        <canvas id="canvas">
+
+        </canvas>
+        <div class="colors">
+            <button id="color-1" onclick="changeColor('red')"></button>
+            <button id="color-2" onclick="changeColor('yellowgreen')"></button>
+            <button id="color-3" onclick="changeColor('blue')"></button>
+            <button id="color-4" onclick="changeColor('yellow')"></button>
+            <button id="color-5" onclick="changeColor('black')"></button>
+        </div>
+        <div class="delete">
+            <button id="btnDelete" onclick="deleteAll()">X</button>
+        </div>
+        <div id="users">
+            <p>Número de usuarios conectados: 0</p>
+        </div>
+    </div>
+</body>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/script.js"></script>
+</html>

@@ -1,4 +1,4 @@
-  const socket = io();
+  const socket = io({ transports: ['websocket'] });
   let click = false;
   let movingMouse = false;
   let xPosition = 0;

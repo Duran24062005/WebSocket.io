@@ -1,4 +1,3 @@
-import { log } from 'console'
 import express from 'express'
 import http from 'http'
 import { fileURLToPath } from 'url'
@@ -24,4 +23,8 @@ app.use(cors())
 
 
 
-server.listen(app.get('port'), () => console.log(`DrawingApp listening on port ${app.get('port')}!`))
+if (!process.env.VERCEL) {
+    server.listen(app.get('port'), () => console.log(`DrawingApp listening on port ${app.get('port')}!`))
+}
+
+export default server
